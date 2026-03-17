@@ -1,0 +1,5 @@
+requests>=2.32.0
+pydantic>=2.6.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+ppi-client>=1.2.0

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "market-alert"
+version = "0.1.0"
+description = "Modular investment monitoring agent for corporate bonds."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Your Name", email = "you@example.com" }
+]
+dependencies = [
+  "requests>=2.32.0",
+  "pydantic>=2.6.0",
+  "pydantic-settings>=2.0.0",
+  "python-dotenv>=1.0.0",
+  "ppi-client>=1.2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["market_alert*", "broker*", "config*"]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
